@@ -74,7 +74,7 @@ def change_member_role(
     data: OrganizationMemberUpdate,
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
-):
+):4
     member = update_member(db, current_user.id, organization_id, user_id, data)
     return next(
         item
